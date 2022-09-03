@@ -25,6 +25,7 @@ Example:
 
 # devtools
 ### Testing status
+*Please add your testing results here.*
 | Script                | Work on NixOS?    | Work on Arch Linux? | Other distros (append here) |
 | ---------             | ---------         | ---------           | ---------                   |
 | archbuild             | yes               | untested            | ...                         |
