@@ -1,6 +1,6 @@
 # pacman
 
-**Warning:** `pacman` and other Arch-related programs here are mostly packaged for experimental purposes. Using `pacman` or its wrappers to install packages on a non-Arch-like distribution will break your system. You have been warned!
+**Warning: Using `pacman` or its wrappers to install packages on a non-Arch-like distribution will break your system. You have been warned!**
 
 Currently, `pacman` and `arch-install-scripts` are available in nixpkgs. If [pacman-6.0.1](https://github.com/NixOS/nixpkgs/pull/188038) and [arch-install-scripts-26](https://github.com/NixOS/nixpkgs/pull/189678) have not yet reached your channel, please apply the following overlays before using Arch-related packages from this NUR repo:
 
