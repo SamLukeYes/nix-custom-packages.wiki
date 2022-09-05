@@ -43,23 +43,27 @@ Example:
 # devtools
 ### Testing status
 *Please add your testing results here.*
-| Script                | Work on NixOS?    | Work on Arch Linux? | Other distros (append here) |
-| ---------             | ---------         | ---------           | ---------                   |
-| archbuild             | yes               | untested            | ...                         |
-| archco                | untested          | untested            | ...                         |
-| archrelease           | untested          | untested            | ...                         |
-| arch-nspawn           | yes               | untested            | ...                         |
-| checkpkg              | untested          | untested            | ...                         |
-| commitpkg             | untested          | untested            | ...                         |
-| crossrepomove         | untested          | untested            | ...                         |
-| diffpkg               | untested          | untested            | ...                         |
-| export-pkgbuild-keys  | untested          | untested            | ...                         |
-| finddeps              | untested          | untested            | ...                         |
-| find-libdeps          | untested          | untested            | ...                         |
-| lddd                  | untested          | untested            | ...                         |
-| makechrootpkg         | yes               | untested            | ...                         |
-| makerepropkg          | untested          | untested            | ...                         |
-| mkarchroot            | yes               | untested            | ...                         |
-| offload-build         | untested          | untested            | ...                         |
-| rebuildpkgs           | untested          | untested            | ...                         |
-| sogrep                | untested          | untested            | ...                         |
+| Script                | NixOS | Arch Linux | Other distros (append here) |
+| ---------             | ----- | ---------  | ---------                   |
+| archbuild             | y     | u          | ...                         |
+| archco                | u     | u          | ...                         |
+| archrelease           | u     | u          | ...                         |
+| arch-nspawn           | y     | u          | ...                         |
+| checkpkg              | u     | u          | ...                         |
+| commitpkg             | u     | u          | ...                         |
+| crossrepomove         | u     | u          | ...                         |
+| diffpkg               | u     | u          | ...                         |
+| export-pkgbuild-keys  | u     | u          | ...                         |
+| finddeps              | u     | u          | ...                         |
+| find-libdeps          | u     | u          | ...                         |
+| lddd                  | u     | u          | ...                         |
+| makechrootpkg         | y     | u          | ...                         |
+| makerepropkg          | u     | u          | ...                         |
+| mkarchroot            | y     | u          | ...                         |
+| offload-build         | u     | u          | ...                         |
+| rebuildpkgs           | u     | u          | ...                         |
+| sogrep                | u     | u          | ...                         |
+y: basically work
+p: partially work (please open an issue to describe the details)
+n: not work at all (open an issue if it is unexpected)
+u: entirely untested
