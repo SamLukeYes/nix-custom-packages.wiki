@@ -1,8 +1,25 @@
 # pacman
 
-**Warning:** Pacman and other Arch-related programs here are mostly packaged for experimental purposes. Using `pacman` or its wrappers to install packages on a non-Arch-like distribution will break your system. You have been warned!
+**Warning:** `pacman` and other Arch-related programs here are mostly packaged for experimental purposes. Using `pacman` or its wrappers to install packages on a non-Arch-like distribution will break your system. You have been warned!
 
-To make pacman and its dependents work, you'll probably need to set up pacman configuration files in `/etc`. On NixOS, this can be done declaratively in `configuration.nix`.
+Currently, `pacman` and `arch-install-scripts` are available in nixpkgs. If [pacman-6.0.1](https://github.com/NixOS/nixpkgs/pull/188038) and [arch-install-scripts-26](https://github.com/NixOS/nixpkgs/pull/189678) have not yet reached your channel, please apply the following overlays before using Arch-related packages from this NUR repo:
+
+```nix
+final: prev: with prev;
+{
+  # https://github.com/NixOS/nixpkgs/pull/189678
+  arch-install-scripts = callPackage "${
+    builtins.fetchTarball "https://github.com/SamLukeYes/nixpkgs/archive/arch-install-scripts.tar.gz"
+  }/pkgs/tools/misc/arch-install-scripts" {};
+
+  # https://github.com/NixOS/nixpkgs/pull/188038
+  pacman = callPackage "${
+    builtins.fetchTarball "https://github.com/SamLukeYes/nixpkgs/archive/pacman.tar.gz"
+  }/pkgs/tools/package-management/pacman" {};
+}
+```
+
+To let `pacman` and its dependents work, you'll probably need to set up its configuration files in `/etc`. On NixOS, this can be done declaratively in `configuration.nix`.
 
 Example:
 
