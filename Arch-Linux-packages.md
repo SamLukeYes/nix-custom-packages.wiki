@@ -63,7 +63,11 @@ Example:
 | offload-build         | u     | u          | ...                         |
 | rebuildpkgs           | u     | u          | ...                         |
 | sogrep                | u     | u          | ...                         |
+
 y: basically work
+
 p: partially work (please open an issue to describe the details)
+
 n: not work at all (open an issue if it is unexpected)
+
 u: entirely untested
