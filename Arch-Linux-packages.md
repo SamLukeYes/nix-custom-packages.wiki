@@ -32,7 +32,7 @@ Example:
 | archco                | u     | u          | ...                         |
 | archrelease           | u     | u          | ...                         |
 | arch-nspawn           | y     | u          | ...                         |
-| checkpkg              | u     | u          | ...                         |
+| checkpkg              | y     | u          | ...                         |
 | commitpkg             | u     | u          | ...                         |
 | crossrepomove         | u     | u          | ...                         |
 | diffpkg               | u     | u          | ...                         |
