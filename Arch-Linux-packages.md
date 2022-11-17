@@ -12,12 +12,26 @@ Example:
     etc = {
       "makepkg.conf".source = "${pkgs.nur.repos.yes.archlinux.devtools}/share/devtools/makepkg-x86_64.conf";
       "pacman.conf".source = "${pkgs.nur.repos.yes.archlinux.devtools}/share/devtools/pacman-extra.conf";
-      "pacman.d/gnupg".source = "${pkgs.nur.repos.yes.archlinux.pacman-gnupg}/etc/pacman.d/gnupg";
       "pacman.d/mirrorlist".text = ''
         Server = https://mirrors.bfsu.edu.cn/archlinux/$repo/os/$arch
         Server = https://m.mirrorz.org/archlinux/$repo/os/$arch
         Server = https://mirror.sjtu.edu.cn/archlinux/$repo/os/$arch
       '';
+    };
+  };
+  systemd = {
+    services = {
+      pacman-init = {
+        script = ''
+          export KEYRING_IMPORT_DIR=${pkgs.nur.repos.yes.archlinux.archlinux-keyring}/share/pacman/keyrings
+          ${pkgs.pacman}/bin/pacman-key --init
+          ${pkgs.pacman}/bin/pacman-key --populate archlinux
+        '';
+        serviceConfig = {
+          Type = "oneshot";
+        };
+        wantedBy = [ "multi-user.target" ];
+      };
     };
   };
 }
