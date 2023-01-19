@@ -38,7 +38,7 @@ Example:
 ```
 
 # devtools
-**NOTE: devtools is currently broken with bash 5.2 in the latest nixpkgs unstable branches. Please manually override the bash used by devtools to build it.**
+**NOTE: `devtools` is currently broken with bash 5.2 in the latest nixpkgs unstable branches. Please manually override the bash used by `devtools` to build it.**
 ### Testing status
 *Please add your testing results here.*
 | Script                | NixOS | Arch Linux | Other distros (append here) |
